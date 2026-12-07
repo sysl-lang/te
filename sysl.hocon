@@ -27,5 +27,5 @@ requires {
 // screen for their syntax colours, with the grammars it carries.
 dependencies {
   termbox2    { git = "github.com/sysl-lang/termbox2", version = "0.4.0" }
-  highlighter { git = "github.com/sysl-lang/highlighter", version = "0.2.2" }
+  highlighter { git = "github.com/sysl-lang/highlighter", version = "0.2.3" }
 }
