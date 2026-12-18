@@ -9,8 +9,8 @@
 
 package {
   name    = "te"
-  version = "0.1.0"
-  sysl    = "0.10.0"
+  version = "0.1.1"
+  sysl    = "0.21.0"
 }
 
 optimization = "2"
@@ -26,6 +26,6 @@ requires {
 // `termbox2` draws the screen and reads the keys and the mouse; `highlighter` tokenizes the lines on
 // screen for their syntax colours, with the grammars it carries.
 dependencies {
-  termbox2    { git = "github.com/sysl-lang/termbox2", version = "0.4.0" }
-  highlighter { git = "github.com/sysl-lang/highlighter", version = "0.2.3" }
+  termbox2    { git = "github.com/sysl-lang/termbox2", version = "0.4.1" }
+  highlighter { git = "github.com/sysl-lang/highlighter", version = "0.3.1" }
 }

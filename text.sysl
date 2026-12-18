@@ -229,7 +229,7 @@ struct Text
     private piece_lines(*self, x: &Node) -> i64
         if x.lines < 0
             x.lines = self.newlines(self.piece(x.src, x.start, x.len))
-            if x.src > 0 then self.sources[x.src - 1].advise(DontNeed, usize(x.start), usize(x.len))
+            if x.src > 0 then _ = self.sources[x.src - 1].advise(DontNeed, usize(x.start), usize(x.len))
 
         x.lines
 
